@@ -22,4 +22,20 @@ In the meantime, you can try cloning the repository without downloading LFS file
 GIT_LFS_SKIP_SMUDGE=1 git clone https://github.com/Wizzerworks/opentoonz
 `````
 
+## Locating brew Packages
+
+You can determine which packages have been install with brew by using
+
+`````
+brew list
+`````
+
+Then you can find out the directory location for any given package with
+
+`````
+brew list <package>
+`````
+
+For example, to find out where the Qt5 libraries are located, use "_brew list qt@5_".
+
 # Resources
