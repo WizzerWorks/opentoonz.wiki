@@ -24,7 +24,7 @@ GIT_LFS_SKIP_SMUDGE=1 git clone https://github.com/Wizzerworks/opentoonz
 
 ## Locating brew Packages
 
-You can determine which packages have been install with brew by using
+You can determine which packages have been installed with brew by using
 
 `````
 brew list
