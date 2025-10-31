@@ -5,7 +5,32 @@ This page provides additional notes and instructions from the original [macOS bu
 The additional instructions and tips found in this document are based on the following environment and dependencies: 
 
 * Macbook Pro laptop, macOS Sonoma, Version 14.5
-* Default brew installation
+* Default brew installation, by default packages will be installed int "_/usr/local/Cellar/_"
+
+# Details
+
+## Configure Environment and Build OpenToonz
+
+Create the build directory with the following:
+
+`````
+cd ~/Documents/opentoonz/toonz
+mkdir build
+cd build
+`````
+
+Include _libjpeg-turbo_ path to **PKG_CONFIG_PATH**
+
+`````
+export PKG_CONFIG_PATH="/usr/local/Cellar/jpeg-turbo/3.1.2/lib/pkgconfig:$PKG_CONFIG_PATH"
+`````
+
+Set up build environment using CMake
+
+`````
+cmake ../sources -DQT_PATH='/usr/local/opt/qt@5/lib'
+make
+`````
 
 # Troubleshooting
 
