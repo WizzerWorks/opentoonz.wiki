@@ -56,13 +56,17 @@ make
 Issue: [git clone fails while downloading Lz4](https://github.com/opentoonz/opentoonz/issues/6244)
 
 When the Git LFS quota is exceeded, large files (such as the third-party libraries) can’t be downloaded.
-The quota automatically resets on the 1st of each month. After that, cloning and downloading LFS files will work again.
+The quota automatically resets on the 1st of each month. After that, cloning and downloading LFS files should work again.
 
 In the meantime, you can try cloning the repository without downloading LFS files
 
 `````
 GIT_LFS_SKIP_SMUDGE=1 git clone https://github.com/Wizzerworks/opentoonz
 `````
+
+### Using Pre-built Third-Party Libraries
+
+You may need to use precompiled libraries for a successful build. Instruction for downloading and installing these libraries can be found on the [Precompiled Third-Party Libraries for OpenToonz Build](https://github.com/andeon/opentoonz-thirdparty-libs/releases/tag/prebuilt-libs-v1) page.
 
 ## Locating brew Packages
 
