@@ -24,7 +24,7 @@ cd ../tiff-4.0.3
 ./configure --disable-lzma && make
 `````
 >[!Note]
-> Skip 'git lfs pull' step if you clone without Git LFS (see Troubleshooting below)
+> Skip '_git lfs pull_' step if you clone without Git LFS (see Troubleshooting below)
 
 ## Build OpenToonz
 
