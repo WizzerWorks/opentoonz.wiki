@@ -9,7 +9,24 @@ The additional instructions and tips found in this document are based on the fol
 
 # Details
 
-## Configure Environment and Build OpenToonz
+## Clone OpenToonz and Configure Environment
+
+These steps will put the OpenToonz repository under /Users/yourlogin/Documents.
+
+`````
+cd ~/Documents
+git clone https://github.com/opentoonz/opentoonz
+cd opentoonz
+git lfs pull
+cd thirdparty/lzo
+cp -r 2.03/include/lzo driver
+cd ../tiff-4.0.3
+./configure --disable-lzma && make
+`````
+>[!Note]
+> Skip 'git lfs pull' step if you clone without Git LFS (see Troubleshooting below)
+
+## Build OpenToonz
 
 Create the build directory with the following:
 
