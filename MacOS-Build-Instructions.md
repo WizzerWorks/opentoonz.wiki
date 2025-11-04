@@ -11,7 +11,7 @@ The additional instructions and tips found in this document are based on the fol
 
 ## Clone OpenToonz and Configure Environment
 
-These steps will put the OpenToonz repository under /Users/yourlogin/Documents.
+These steps will put the OpenToonz repository under **$HOME/Documents**.
 
 `````
 cd ~/Documents
