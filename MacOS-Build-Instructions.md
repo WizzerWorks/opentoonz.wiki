@@ -21,7 +21,7 @@ git lfs pull
 cd thirdparty/lzo
 cp -r 2.03/include/lzo driver
 cd ../tiff-4.0.3
-./configure --disable-lzma && make
+./configure --disable-lzma && make && make install
 `````
 >[!Note]
 > Skip '_git lfs pull_' step if you clone without Git LFS (see Troubleshooting below)
