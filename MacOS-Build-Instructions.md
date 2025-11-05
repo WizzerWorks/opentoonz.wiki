@@ -49,6 +49,17 @@ cmake ../sources -DQT_PATH=$(brew --prefix qt@5)/lib -DQt5_DIR=$(brew --prefix q
 make
 `````
 
+## Create the **stuff** Directory
+
+If you have installed OpenToonz on the machine already, you can skip this. Otherwise, you need to create the _stuff_ folder with the following:
+
+`````
+cd ~/Documents/opentoonz
+sudo mkdir /Applications/OpenToonz
+sudo cp -r stuff /Applications/OpenToonz/OpenToonz_stuff
+sudo chmod -R 777 /Applications/OpenToonz
+`````
+
 # Troubleshooting
 
 ## Git LFS Quota
