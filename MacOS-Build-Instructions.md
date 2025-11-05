@@ -45,7 +45,7 @@ export PKG_CONFIG_PATH="/usr/local/Cellar/jpeg-turbo/3.1.2/lib/pkgconfig:$PKG_CO
 Set up build environment using CMake
 
 `````
-cmake ../sources -DQT_PATH='/usr/local/opt/qt@5/lib'
+cmake ../sources -DQT_PATH=$(brew --prefix qt@5)/lib -DQt5_DIR=$(brew --prefix qt@5)/lib/cmake/Qt5 -DCMAKE_PREFIX_PATH=$(brew --prefix qt@5)/lib/cmake/Qt5 -DWITH_TRANSLATION=OFF
 make
 `````
 
