@@ -30,6 +30,15 @@ sudo apt install sane-airscan
 scanimage -L
 `````
 
+You should see something like:
+
+`````
+$ scanimage -L
+device `escl:https://192.168.1.24:443' is a HP LaserJet MFP M234sdw (473506) platen,adf scanner
+device `hpaio:/net/hp_laserjet_mfp_m232-m237?ip=192.168.1.24&queue=false' is a Hewlett-Packard hp_laserjet_mfp_m232-m237 all-in-one
+device `airscan:e0:HP LaserJet MFP M234sdw (473506)' is a eSCL HP LaserJet MFP M234sdw (473506) ip=192.168.1.24, 2002:a161:f6a9:0:5e60:baff:fe47:3506
+`````
+
 * Manually specify a Wi-Fi scanner IP if automatic discovery (mDNS/Avahi) fails by editing /_etc/sane.d/airscan.conf_ or setting the device URL using environment variables as documented in the [SANE AirScan Manual Pages](https://www.google.com/goto?url=CAESgAEBxCJF11lD_jl2csbdj2f7jXzWZywzr5xgYI92OGIdOdXiuSnP_8y2BmISQA8ANeDORr2YM9xElnqdSG1R5UFqk9Tfm8yrgQaXmJbc8_u681QPdOx73xVk-UT01WIgfC4gb1NnSgOxHmNjxTa1dC8q_zr9l9VrFGA-sITHjgMW_Q).
 
 * Vendor-specific drivers (Brother, Epson, HP, Canon): Brands like Brother, Epson, and HP provide Linux .deb drivers or specific SANE backends, though some older Epson or Canon setups on Ubuntu 24.04 may require matching libsane[1](https://www.google.com/goto?url=CAESgAEBxCJF11lD_jl2csbdj2f7jXzWZywzr5xgYI92OGIdOdXiuSnP_8y2BmISQA8ANeDORr2YM9xElnqdSG1R5UFqk9Tfm8yrgQaXmJbc8_u681QPdOx73xVk-UT01WIgfC4gb1NnSgOxHmNjxTa1dC8q_zr9l9VrFGA-sITHjgMW_Q) dependencies or legacy library packages.
