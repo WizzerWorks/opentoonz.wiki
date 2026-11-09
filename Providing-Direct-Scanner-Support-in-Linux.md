@@ -12,3 +12,24 @@ Most modern Wi-Fi all-in-one printers and network scanners support driverless pr
 * WSD (Microsoft Web Services for Devices)
 
 Ubuntu 24.04 uses the [Ubuntu Package Manager for sane-airscan](https://www.google.com/goto?url=CAESdQHEIkXX_5riTC95A30zQGbsK1qg7qWFof86egOA9R5xsWApF_dxjoSDNSjOnk2ZisVzR0UFizXP5nKozUr1HTcXxYCASrXYGzh6unpk7ZlmYQHSMLJ3IdiaE0v8m0FpJOroD__aKX519kHH6A8dSeE1kzryFg) to automatically discover and communicate with these devices over your local Wi-Fi network. You can use default GUI apps like Document Scanner (simple-scan) or command-line tools like scanimage -L to see and use the device.
+
+# Manual Configuration & Troubleshooting Steps
+
+If Ubuntu 24.04 does not automatically see your Wi-Fi scanner, you can troubleshoot or configure it using these approaches:
+
+* Install the AirScan package manually (if not already present):
+
+`````
+sudo apt update
+sudo apt install sane-airscan
+`````
+
+• Check SANE device detection via the terminal:
+
+`````
+scanimage -L
+`````
+
+* Manually specify a Wi-Fi scanner IP if automatic discovery (mDNS/Avahi) fails by editing /_etc/sane.d/airscan.conf_ or setting the device URL using environment variables as documented in the [SANE AirScan Manual Pages](https://www.google.com/goto?url=CAESgAEBxCJF11lD_jl2csbdj2f7jXzWZywzr5xgYI92OGIdOdXiuSnP_8y2BmISQA8ANeDORr2YM9xElnqdSG1R5UFqk9Tfm8yrgQaXmJbc8_u681QPdOx73xVk-UT01WIgfC4gb1NnSgOxHmNjxTa1dC8q_zr9l9VrFGA-sITHjgMW_Q).
+
+* Vendor-specific drivers (Brother, Epson, HP, Canon): Brands like Brother, Epson, and HP provide Linux .deb drivers or specific SANE backends, though some older Epson or Canon setups on Ubuntu 24.04 may require matching libsane[1](https://www.google.com/goto?url=CAESgAEBxCJF11lD_jl2csbdj2f7jXzWZywzr5xgYI92OGIdOdXiuSnP_8y2BmISQA8ANeDORr2YM9xElnqdSG1R5UFqk9Tfm8yrgQaXmJbc8_u681QPdOx73xVk-UT01WIgfC4gb1NnSgOxHmNjxTa1dC8q_zr9l9VrFGA-sITHjgMW_Q) dependencies or legacy library packages.
