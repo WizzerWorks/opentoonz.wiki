@@ -1,4 +1,4 @@
-This page discusses ways to re-introduce scanning support in OpenToonz.
+This page discusses scanning support for OpenToonz on the Linux platform. While we are waiting for support directly in the OpenToonz tool, Linux provides support via the SANE protocol for modern scanners.
 
 # Dependencies
 
